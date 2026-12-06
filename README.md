@@ -2,7 +2,7 @@
 
 A Claude Code plugin and project template for the code -> sim -> real-robot ladder. It gives every repo a brain (project
 memory), hands (MCP servers), specialists (self-testing subagents), and verbs (repeatable
-commands) -- so each session tests its own work against acceptance criteria before you see it.
+commands), so each session tests its own work against acceptance criteria before you see it.
 
 This repo is BOTH a plugin marketplace and a per-repo template.
 
@@ -28,7 +28,7 @@ robotics-devkit/
 1. **Feed it the plan.** Put `docs/PLAN.md` in every repo and `@`-reference it from
    `CLAUDE.md`. Now every session knows the mission, the ladder, and your acceptance-criteria style.
 2. **Give it a brain per repo:** `.claude/CLAUDE.md` (stack + layout + Definition of Done).
-3. **Give it hands:** MCP servers -- github (PRs/CI), hf (datasets/models), playwright (sim backends).
+3. **Give it hands:** MCP servers: github (PRs/CI), hf (datasets/models), playwright (sim backends).
 4. **Give it specialists:** the 3 subagents test the work before you see it.
 5. **Give it verbs:** the 4 commands are the moves you repeat on every repo.
 

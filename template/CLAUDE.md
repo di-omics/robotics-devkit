@@ -1,6 +1,6 @@
-# <Repo Name> -- robotics repo
+# <Repo Name>: robotics repo
 
-Master plan and acceptance-criteria style live here -- read it first:
+Master plan and acceptance-criteria style live here. Read it first:
 @docs/PLAN.md
 
 ## Mission
@@ -24,7 +24,7 @@ acceptance criteria met and demonstrated (a GIF or a results table), not promise
     docs/PLAN.md    the master plan
     .claude/             config (this file + settings.json)
 
-## Definition of Done (reduce-to-practice -- non-negotiable)
+## Definition of Done (reduce-to-practice, non-negotiable)
 Every task and every README states, up front:
 - Objective (1 sentence).
 - Acceptance criteria (observable + testable, with numeric thresholds).

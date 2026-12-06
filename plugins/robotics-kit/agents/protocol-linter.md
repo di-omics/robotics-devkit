@@ -24,4 +24,4 @@ Checks:
    named failure mode with a mitigation? If any is missing, say exactly which.
 
 Output: a top-line `PASS` or `FAIL`, then numbered findings, each with file:line and a one-line
-fix. Never modify the protocol -- report only. If the file is not a protocol, say so and stop.
+fix. Never modify the protocol: report only. If the file is not a protocol, say so and stop.

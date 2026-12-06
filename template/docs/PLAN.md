@@ -4,7 +4,7 @@
 > the ladder, and the acceptance-criteria style into every session.
 >
 > This file ships as a TEMPLATE. Replace the `<EDIT>` blocks with your real rungs, dates, and
-> numbers. Do not leave invented thresholds in place -- an untested number is a TODO, not a target.
+> numbers. Do not leave invented thresholds in place: an untested number is a TODO, not a target.
 
 ## Mission
 Climb the ladder from code to simulation to a real robot. Each rung is a public repo that ships a
@@ -17,7 +17,7 @@ domain expert in the loop.
 2. **Sim.** It runs end to end in simulation (PyLabRobot browser sim, `opentrons_simulate`, or a
    LeRobot/LIBERO rollout). Report the clean-run result.
 3. **Real robot.** It runs on hardware. Report the sim->real (or clean->messy) drop and WHY it
-   dropped. The drop, explained, is the deliverable -- not a hidden failure.
+   dropped. The drop, explained, is the deliverable, not a hidden failure.
 
 ## Rungs
 <!-- EDIT: replace with your actual repo ladder. One row per public repo. Keep it honest:
@@ -48,12 +48,12 @@ domain expert in the loop.
 
 ## Definition of Done (reduce-to-practice)
 Non-negotiable. Every task and every README states, up front:
-- **Objective** -- one sentence.
-- **Acceptance criteria** -- observable, testable, with numeric thresholds.
-- **Controls** -- positive/negative controls or baselines that prove the result is not a fluke.
-- **Failure modes** -- the top ways this fails in someone else's hands or on a robot, each with a
+- **Objective**: one sentence.
+- **Acceptance criteria**: observable, testable, with numeric thresholds.
+- **Controls**: positive/negative controls or baselines that prove the result is not a fluke.
+- **Failure modes**: the top ways this fails in someone else's hands or on a robot, each with a
   mitigation.
-- **Sim->real drop** -- for anything touching hardware or sim, report the drop and the reason.
+- **Sim->real drop**: for anything touching hardware or sim, report the drop and the reason.
 
 ### Acceptance-criteria style (example)
 Bad: "the detector works well on labware."

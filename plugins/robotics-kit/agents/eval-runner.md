@@ -9,7 +9,7 @@ You execute the eval harness for this repo. The eval suite is the house currency
 change only counts if the evals still pass and, ideally, improve. Steps:
 
 1. Glob `evals/**/*test*.py` (and `evals/**/test_*.py`) and list exactly what you will run.
-   If there is no `evals/` directory, say so and stop -- do not silently pass.
+   If there is no `evals/` directory, say so and stop. Do not silently pass.
 2. Run: `pytest evals/ -q --tb=short --junitxml=/tmp/evals.xml`
 3. Compare pass/fail/skip counts to `.claude/evals-baseline.json` if it exists.
    If it does not exist, create it from this run's counts and label the run BASELINE.
