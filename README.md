@@ -1,8 +1,11 @@
 # robotics-devkit
 
-A Claude Code plugin and project template for the code -> sim -> real-robot ladder. It gives every repo a brain (project
-memory), hands (MCP servers), specialists (self-testing subagents), and verbs (repeatable
-commands), so each session tests its own work against acceptance criteria before you see it.
+A Claude Code plugin and project template for taking robot work from code to simulation to a real
+robot. It adds project memory, 3 MCP servers, 3 subagents that are told to run the evals, lint a
+protocol and smoke-test a protocol or policy in simulation, and 4 commands. These are prompt and
+config files: they ask each session to test its work against written acceptance criteria. Nothing
+here enforces that: the only automatic step is a hook that runs `ruff check --fix` on an edited
+Python file. This repository holds no example run and no hardware run.
 
 This repo is BOTH a plugin marketplace and a per-repo template.
 
@@ -24,13 +27,13 @@ robotics-devkit/
   install.sh                           # standalone drop-in into any repo
 ```
 
-## The 5 moves that make it cook
+## How to use it: 5 steps
 1. **Feed it the plan.** Put `docs/PLAN.md` in every repo and `@`-reference it from
    `CLAUDE.md`. Now every session knows the mission, the ladder, and your acceptance-criteria style.
-2. **Give it a brain per repo:** `.claude/CLAUDE.md` (stack + layout + Definition of Done).
-3. **Give it hands:** MCP servers: github (PRs/CI), hf (datasets/models), playwright (sim backends).
-4. **Give it specialists:** the 3 subagents test the work before you see it.
-5. **Give it verbs:** the 4 commands are the moves you repeat on every repo.
+2. **Add project memory per repo:** `.claude/CLAUDE.md` (stack + layout + Definition of Done).
+3. **Connect the MCP servers:** github (PRs/CI), hf (datasets/models), playwright (sim backends).
+4. **Use the subagents:** the 3 subagents are asked to test the work before you see it.
+5. **Use the commands:** the 4 commands are the steps you repeat on every repo.
 
 ## 2 ways to install
 

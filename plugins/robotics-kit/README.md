@@ -1,7 +1,7 @@
 # robotics-kit (plugin)
 
-Reduce-to-practice toolkit for the code -> sim -> real-robot ladder. Every session tests its own
-work against acceptance criteria before you see it.
+Reduce-to-practice toolkit for the code -> sim -> real-robot ladder. Each session is asked to test
+its own work against acceptance criteria before you see it.
 
 ## What you get
 **Subagents** (`agents/`)
