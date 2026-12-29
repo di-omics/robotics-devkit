@@ -1,6 +1,6 @@
 ---
 name: eval-runner
-description: Run evals/ with pytest, compare to baseline, report regressions. Use after any model/policy/protocol change or before a commit. This is the "never commit on red" enforcer.
+description: Run evals/ with pytest, compare to baseline, report regressions. Use after any model/policy/protocol change or before a commit. This is the "never commit on red" check.
 tools: Read, Bash, Grep, Glob
 model: sonnet
 ---

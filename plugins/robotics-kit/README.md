@@ -5,7 +5,7 @@ its own work against acceptance criteria before you see it.
 
 ## What you get
 **Subagents** (`agents/`)
-- `eval-runner`: runs `evals/` with pytest, compares to baseline, blocks on regression.
+- `eval-runner`: runs `evals/` with pytest, compares to baseline, reports regressions with an `OK TO COMMIT` or `BLOCK` verdict.
 - `protocol-linter`: lints a PyLabRobot/Opentrons protocol for safety + sim-readiness + reduce-to-practice gaps.
 - `sim-smoke-tester`: proves a protocol/policy runs in sim before any hardware run.
 
